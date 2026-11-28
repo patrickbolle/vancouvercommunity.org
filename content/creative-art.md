@@ -87,6 +87,10 @@ order: 1
 What is under the story?
 - **Find it:** [instagram.com/understory.experiences](https://www.instagram.com/understory.experiences/)
 
+## Fiber Arts Tea BC Cancer Benefit Dec 12
+- **What:** Come by and visit our fiber art makers of toys, fiber designer wear, hearts to benefit BC Cancer the date of our event is Saturday December 12th 1 pm-3:45 pm at Trinity Grace United Church to support continued Cancer research and support for families impacted by Cancer benefit BC Cancer Foundation
+- **Cost:** By Donation
+
 ---
 
 ## Venues & Spaces
