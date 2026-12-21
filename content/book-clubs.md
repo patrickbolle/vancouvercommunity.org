@@ -73,3 +73,10 @@ order: 1
 - **What:** Matches Vancouver readers into small neighbourhood book clubs of 4 to 8 people who love the same kinds of books, then introduces you by email. No cost to sign up; you pay $15 only when your group is ready
 - **Cost:** $15 when your group is ready
 - **Find it:** [{{ mutuals.domain }}]({{ mutuals.links.listingBookClubs }})
+
+## Wise Read
+- **What:** In-person book club that reads one book a season and talks about what it can change in everyday life. Open to everyone
+- **Where:** North Vancouver
+- **When:** Thursdays 12–2pm
+- **Cost:** Free
+- **Find it:** [instagram.com/wisehuman.ca](https://www.instagram.com/wisehuman.ca)
