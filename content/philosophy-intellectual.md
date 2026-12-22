@@ -2,7 +2,7 @@
 layout: category
 tags: category
 title: "Philosophy & Discussion"
-description: "9 discussion groups — philosophy circles, Socratic cafes, and deep-conversation meetups for the genuinely curious."
+description: "10 discussion groups — philosophy circles, Socratic cafes, and deep-conversation meetups for the genuinely curious."
 emoji: "🤔"
 group: intellectual
 order: 2
@@ -35,3 +35,7 @@ order: 2
 - **What:** Nerdy science talks, drink in hand. Three short, fun talks from researchers and experts on a night out with curious people. Proceeds go to a good cause each time
 - **Where:** The Fox Cabaret, Mount Pleasant
 - **Find it:** [vancouver.nerdnite.com](https://vancouver.nerdnite.com/)
+
+## Open Asia 开放亚洲
+- **What:** Chinese and English discussion group for adults 18+ in Metro Vancouver. Drawing on Chinese and other Asian perspectives, they talk about communication, boundaries and informed consent in open relationships. Come solo or just listen
+- **Find it:** [facebook.com/OpenAsiaVancouver](https://www.facebook.com/OpenAsiaVancouver/)
