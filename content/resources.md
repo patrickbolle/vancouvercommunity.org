@@ -195,3 +195,8 @@ order: 3
 - **What:** Food and drink news and reviews
 - **Size:** 476,000+ followers
 - **Find it:** [instagram.com/dishedvancouver](https://instagram.com/dishedvancouver)
+
+## Vancouver Homeowner Painting Q&A — Avenor Painting and Renovation
+- **What:** A free, open-to-all Q&A group for Vancouver-area homeowners planning interior or exterior painting, hosted by Avenor Painting and Renovation. Bring questions about preparation, paint choices, exterior timing, pressure washing, and epoxy garage floors — practical homeowner advice, not a sales presentation. Upcoming free online exterior painting Q&A: January 9, 2027. Event details: https://discover.events.com/online/e/business/free-exterior-painting-vancouver-homeowners-online-458423570 Avenor Painting and Renovation is a residential interior and exterior painting company based at #250-997 Seym…
+- **Cost:** Free
+- **Find it:** [avenorpainting.ca](https://www.avenorpainting.ca/)
