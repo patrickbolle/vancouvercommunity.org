@@ -123,3 +123,7 @@ order: 2
 - **What:** A low-pressure way to meet people through books. Get matched into a neighbourhood book club of 4 to 8 people who love the same kinds of books. No cost to sign up; you pay $15 only when your group is ready
 - **Cost:** $15 when your group is ready
 - **Find it:** [{{ mutuals.domain }}]({{ mutuals.links.listingSocial }})
+
+## AnonymousMsg
+- **What:** AnonymousMsg is a free, login-free anonymous message link and Q&A card studio designed for Instagram Stories, Snapchat, TikTok, and group chats. Switch effortlessly between Ask Me Anything, Honest TBH, Roast Me, Confess, Send a Song, or custom prompts, share via direct link or 8-character Story code, read messages privately, and export crisp 9:16 Q&A reply cards.
+- **Cost:** Free
