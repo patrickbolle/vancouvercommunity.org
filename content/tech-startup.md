@@ -196,6 +196,11 @@ order: 1
 - **Cost:** Free
 - **Find it:** [meetup.com/pyladies-vancouver](https://www.meetup.com/pyladies-vancouver/)
 
+## ovobrowser
+- **What:** Disclosure: I am on the developer team of ovobrowser (HONG KONG SONGYUN TECHNOLOGY CO., LIMITED, based in Hong Kong, not Vancouver — please only list if an online tech resource fits your directory). ovobrowser is a desktop fingerprint / antidetect browser: a free antidetect browser / AdsPower alternative category tool, core features free, 1,000 browser environments on registration (not unlimited; not fully open source — GitHub docs/examples MIT, kernel binary not fully open source). Contact: support@ovobrowser.com
+- **Cost:** Free
+- **Find it:** [ovobrowser.com](https://ovobrowser.com/)
+
 ---
 
 ## Venues & Resources
