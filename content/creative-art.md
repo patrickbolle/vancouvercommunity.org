@@ -87,6 +87,10 @@ order: 1
 What is under the story?
 - **Find it:** [instagram.com/understory.experiences](https://www.instagram.com/understory.experiences/)
 
+## Roast Me
+- **What:** Roast Me is a free, zero-login AI comedy roast generator. Upload a selfie or enter a quick bio to get an instant witty roast across 6 distinct comedy personas, complete with shareable 9:16 Story posters and friend challenge cards.
+- **Cost:** Free
+
 ---
 
 ## Venues & Spaces
