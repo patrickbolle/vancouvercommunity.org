@@ -30,6 +30,10 @@ order: 2
 - **What:** Urban photography walks and exhibitions. Capture the city's stories
 - **Find it:** [meetup.com/metro-vancouver-street-photography](https://meetup.com/metro-vancouver-street-photography)
 
+## Facial Harmony
+- **What:** Facial Harmony is a private, browser-based 478-point facial proportion and styling suite. Get instant symmetry, golden ratio, face shape, side profile E-line, true mirror, perceived photo age, and 12-season color analysis with zero sign-up, plus optional detailed styling reports for hair, eyewear, and wardrobe.
+- **Cost:** Free
+
 ---
 
 ## Venues & Resources
