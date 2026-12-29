@@ -40,7 +40,7 @@ const pitch =
 const headline = "A Vancouver book club you'll look forward to.";
 const steps = [
   "Tell it a few books you love.",
-  "It matches you with five or six nearby readers who like the same books, from Kits to East Van.",
+  "It matches you with four or five nearby readers who like the same books, from Kits to East Van.",
   "You get introduced by email and pick your first book together.",
 ];
 
