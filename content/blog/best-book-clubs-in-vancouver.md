@@ -43,7 +43,7 @@ Some people come for the books; some come for the argument. If that's you:
 
 ## If you want a small book club close to home
 
-Big book clubs can feel like a crowd. **[{{ mutuals.name }}]({{ mutuals.links.blogBookClubs }})** takes the other approach: it matches you with 4 to 8 neighbours who love the same kinds of books, then introduces you by email. Free to join. $15 only when your group is ready. (Full disclosure: I built it, for the same reason I built this directory.)
+Big book clubs can feel like a crowd. **[{{ mutuals.name }}]({{ mutuals.links.blogBookClubs }})** takes the other approach: it matches you with four or five neighbours who love the same kinds of books, then introduces you by email. Free to join. $15 only when your group is ready. (Full disclosure: I built it, for the same reason I built this directory.)
 
 ## How to actually stick with one
 

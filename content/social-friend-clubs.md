@@ -120,6 +120,6 @@ order: 2
 - **Find it:** [Vancouver Recreation: seniors social](https://anc.ca.apm.activecommunities.com/vancouver/activity/search?onlineSiteId=0&activity_keyword=seniors%20social&viewMode=list)
 
 ## {{ mutuals.name }}
-- **What:** A low-pressure way to meet people through books. Get matched into a neighbourhood book club of 4 to 8 people who love the same kinds of books. No cost to sign up; you pay $15 only when your group is ready
+- **What:** A low-pressure way to meet people through books. Get matched into a neighbourhood book club of five or six people who love the same kinds of books. No cost to sign up; you pay $15 only when your group is ready
 - **Cost:** $15 when your group is ready
 - **Find it:** [{{ mutuals.domain }}]({{ mutuals.links.listingSocial }})
