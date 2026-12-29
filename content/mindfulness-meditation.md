@@ -82,6 +82,11 @@ Our events and classes are offered online, with some in-person offerings in the 
 - **When:** Intro sessions Sat & Sun 11am–12pm
 - **Find it:** [meditationlife.ca](http://meditationlife.ca)
 
+## Vancouver Circling
+- **What:** Several drop-in meetings per month. Circling is a relational practice where participants share their in-the-moment experience, exploring what is present within themselves and the group.
+- **Cost:** Paid
+- **Find it:** [vancouvercircling.com](https://www.vancouvercircling.com/)
+
 ---
 
 ## Venues & Resources
