@@ -34,13 +34,13 @@ function link(placement, path) {
 const price = "Free to join · $15 when your group is ready · no subscription";
 const pitch =
   name +
-  " matches Vancouver readers into small neighbourhood book clubs: 4 to 8 people nearby who love the same kinds of books.";
+  " matches Vancouver readers into small neighbourhood book clubs: five or six people nearby who love the same kinds of books.";
 
 // The approved mutuals headline and the three steps, from mutuals.fm.
 const headline = "A Vancouver book club you'll look forward to.";
 const steps = [
   "Tell it a few books you love.",
-  "It matches you with 4 to 8 nearby readers who like the same books, from Kits to East Van.",
+  "It matches you with five or six nearby readers who like the same books, from Kits to East Van.",
   "You get introduced by email and pick your first book together.",
 ];
 
@@ -88,7 +88,7 @@ const mutuals = {
   compactText:
     "Looking for a small, regular group? " +
     name +
-    " matches Vancouver readers into neighbourhood book clubs of 4 to 8 people who love the same kinds of books.",
+    " matches Vancouver readers into neighbourhood book clubs of five or six people who love the same kinds of books.",
   categories,
   // Pre-built links for markdown content (keyed by placement).
   links: {
