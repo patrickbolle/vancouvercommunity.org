@@ -648,7 +648,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }).then(function(r) {
           // A non-JSON reply (an error page) counts as a server error.
           return r.json().catch(function() { return {}; }).then(function(data) {
-            return { ok: r.ok, data: data || {} };
+            return { ok: r.ok, status: r.status, data: data || {} };
           });
         }).then(function(res) {
           if (res.ok && res.data.success) {
@@ -656,8 +656,9 @@ document.addEventListener('DOMContentLoaded', function() {
             input.value = '';
             if (typeof umami !== 'undefined') umami.track('newsletter-signup', { source: source });
           } else {
-            var serverMsg = typeof res.data.error === 'string' && res.data.error.trim();
-            say('error', serverMsg || 'Could not subscribe just now. Try again, or email vancouver@bolle.co.');
+            say('error', res.status === 400
+              ? 'Check your email address and try again.'
+              : 'Could not subscribe. Try again. If you’ve signed up with this address before, email vancouver@bolle.co.');
           }
         }, function() {
           say('error', 'Could not reach the server. Check your connection and try again.');

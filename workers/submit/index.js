@@ -247,7 +247,9 @@ async function handleSubmit(data, env, rid) {
       const match = isDuplicateName ? "name" : "link";
       log(rid, "info", `Duplicate detected`, { name: cleanName, match });
       return new Response(JSON.stringify({
-        error: `It looks like "${cleanName}" might already be listed in this category. If this is a different group, try changing the name slightly.`
+        error: isDuplicateName
+          ? `It looks like "${cleanName}" might already be listed in this category. If this is a different group, try changing the name slightly.`
+          : `That link is already listed in this category. If "${cleanName}" is a different group, use its own link or leave the link blank.`
       }), { status: 409, headers: corsHeaders });
     }
   }
@@ -545,7 +547,7 @@ export default {
       });
       return new Response(JSON.stringify({
         error: "Server error",
-        message: "Something went wrong. Please try again or email hello@vancouvercommunity.org.",
+        message: "Something went wrong. Please try again or email vancouver@bolle.co.",
         rid
       }), { status: 500, headers: corsHeaders });
     }

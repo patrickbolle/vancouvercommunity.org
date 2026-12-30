@@ -107,7 +107,9 @@ permalink: /submit/
         form.reset();
       } else {
         const serverMsg = result && typeof result.error === 'string' && result.error.trim();
-        say('error', (serverMsg || 'Something went wrong on our side.') + ' Your answers are still here. Try again, or email vancouver@bolle.co.');
+        say('error', serverMsg && res.status < 500
+          ? serverMsg + ' Your answers are still here. For help, email vancouver@bolle.co.'
+          : 'Something went wrong on our side. Your answers are still here. Try again, or email vancouver@bolle.co.');
       }
     } catch (err) {
       say('error', 'Could not reach the server. Check your connection and try again, or email vancouver@bolle.co.');
