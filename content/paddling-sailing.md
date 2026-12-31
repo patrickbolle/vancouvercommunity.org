@@ -59,6 +59,9 @@ added: 2026-11-14
 - **What:** Dragon boat team for women who have had a breast cancer diagnosis. "A floating support group" and proof of a full, active life after breast cancer
 - **Find it:** [abreastinaboat.com](https://www.abreastinaboat.com/)
 
+## OneQuiz: Couples Compatibility Test
+- **What:** OneQuiz offers a free online compatibility test for couples. Rate 12 everyday statements in about 2 minutes to get a 0-100 score across communication, shared values, closeness and daily rhythm. Take it solo or invite your partner to compare answers; no sign-up required.
+
 ---
 
 ## Venues & Resources
