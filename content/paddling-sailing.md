@@ -59,6 +59,9 @@ added: 2026-11-14
 - **What:** Dragon boat team for women who have had a breast cancer diagnosis. "A floating support group" and proof of a full, active life after breast cancer
 - **Find it:** [abreastinaboat.com](https://www.abreastinaboat.com/)
 
+## Is This Image AI Detector
+- **What:** Is This Image AI is a free online AI image detector. Upload a JPG, PNG or WebP image (up to 10 MB) and get a clear result with an AI-generation signal score and, when the signal is strong, a likely source generator. One free check per day, no account needed; a developer API is available.
+
 ---
 
 ## Venues & Resources
