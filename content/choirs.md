@@ -83,3 +83,10 @@ added: 2026-11-14
 - **When:** At least once a month
 - **Where:** Consulate General of Indonesia, 1630 Alberni St
 - **Find it:** [meetup.com/indonesian-vancouver-nusantara-vnc-community-choir](https://www.meetup.com/indonesian-vancouver-nusantara-vnc-community-choir/)
+
+## Vocal Improv with Emily V
+- **What:** Play with different vocal improv structures in a fun, low-pressure group. No experience required
+- **When:** Every other Thursday, 12–2pm
+- **Where:** East Van
+- **Cost:** Paid
+- **Find it:** [emilyvmusic.weebly.com](https://emilyvmusic.weebly.com/)
