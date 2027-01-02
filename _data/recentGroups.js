@@ -5,12 +5,12 @@ const mutuals = require("./mutuals.js");
 // Recently added groups — update this list when new groups are merged.
 // The build enriches each entry with description and category title from the markdown.
 const recent = [
+  { name: "Tiny Choir", categorySlug: "choirs" },
   { name: "Open Asia 开放亚洲", categorySlug: "philosophy-intellectual" },
   { name: "Wise Read", categorySlug: "book-clubs" },
   { name: "Vancouver D&D Collective", categorySlug: "tabletop-rpg" },
   { name: "Vancouver Pub Nights", categorySlug: "social-friend-clubs" },
   { name: "K9 Run", categorySlug: "dogs" },
-  { name: "Vancouver Ultimate League", categorySlug: "more-sports" },
 ];
 
 module.exports = function () {

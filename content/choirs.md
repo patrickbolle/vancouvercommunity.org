@@ -83,3 +83,9 @@ added: 2026-11-14
 - **When:** At least once a month
 - **Where:** Consulate General of Indonesia, 1630 Alberni St
 - **Find it:** [meetup.com/indonesian-vancouver-nusantara-vnc-community-choir](https://www.meetup.com/indonesian-vancouver-nusantara-vnc-community-choir/)
+
+## Tiny Choir
+- **What:** Weekly East Van choir singing mostly pop and musicals, with some folk and world music. No experience necessary, and they have a hoot
+- **Where:** East Vancouver
+- **When:** Weekly
+- **Find it:** [emilyvmusic.weebly.com](https://emilyvmusic.weebly.com/)
